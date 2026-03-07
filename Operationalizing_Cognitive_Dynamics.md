@@ -5,7 +5,7 @@
 - **Date:** October 2023
 - **Subject:** Advanced Human Capital Strategy / Executive Leadership Development
 - **Framework:** [Quantum Mindfulness Architecture: A Strategic Framework for Cognitive Agility and Decision-Making](https://doi.org/10.5281/zenodo.18398362)
-- **Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+- **Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
 
 ---
 ### Executive Summary
@@ -143,5 +143,5 @@ The dual objectives are **Perceptual Freedom** and **Dynamic Mastery**, allowing
 
 ---
 **Formal Citation:**
-F. Dion, Ph.D. (2023). *White Paper: Operationalizing Cognitive Dynamics*. TUOS Press. DOI: 10.5281/zenodo.18398648.
+Dion Fryson, Ph.D. (2023). *White Paper: Operationalizing Cognitive Dynamics*. TUOS Press. DOI: 10.5281/zenodo.18398648.
 ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897)
